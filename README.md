@@ -1,11 +1,11 @@
-<!-- Header styling inspired by the project's overview repository. -->
 <div align="center">
 
-# TRISHUL VANI
+<img src="assets/trishul-vani-banner.gif" alt="TRISHUL VANI — speech enhancement research prototype" width="100%" />
 
-### Speech enhancement experiments for noisy audio
+## TRISHUL VANI
 
-A Python prototype for exploring noise mixing, adaptive filtering, RNNoise, and microphone capture through a visual dashboard and command-line experiments.
+**Explore clearer speech in noisy audio.**  
+Mix controlled noise, compare enhancement methods, and inspect the results.
 
 [Open the project](https://github.com/TrishulVani/Trishulvani_raw_testing) · [Dashboard](#launch-the-dashboard) · [Experiments](#run-the-command-line-experiments)
 
@@ -136,3 +136,4 @@ This prototype brings together Python audio tooling, adaptive filtering experime
 **TRISHUL VANI · Audio enhancement research prototype**
 
 </div>
+

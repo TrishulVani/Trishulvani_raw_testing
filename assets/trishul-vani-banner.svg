@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+  <title id="title">TRISHUL VANI — speech enhancement research prototype</title>
+  <desc id="desc">A warm ivory and deep green project banner with a stylized audio waveform, impulse-noise peaks, and the TRISHUL VANI name.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#203c32"/>
+      <stop offset="1" stop-color="#315447"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f2765b"/>
+      <stop offset="1" stop-color="#ffc18e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="460" rx="34" fill="#f3efe5"/>
+  <circle cx="1500" cy="72" r="170" fill="#e9e4d8" opacity=".5"/>
+  <circle cx="60" cy="438" r="128" fill="#e5e8de" opacity=".52"/>
+
+  <g transform="translate(58 54)">
+    <rect width="54" height="54" rx="16" fill="#203c32"/>
+    <path d="M10 27h7l5-12 7 25 7-19 5 11h8" fill="none" stroke="#f3efe5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="43" cy="32" r="3" fill="#f2765b"/>
+  </g>
+
+  <text x="132" y="91" fill="#203c32" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="3">A SPEECH ENHANCEMENT RESEARCH PROTOTYPE</text>
+  <text x="60" y="214" fill="#142d28" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-weight="700" letter-spacing="-2">TRISHUL VANI</text>
+  <text x="64" y="266" fill="#49675b" font-family="Arial, Helvetica, sans-serif" font-size="27">Explore clearer speech in noisy audio.</text>
+
+  <g transform="translate(64 318)">
+    <rect width="420" height="46" rx="23" fill="#e6e1d5"/>
+    <circle cx="23" cy="23" r="5" fill="#f2765b"/>
+    <text x="43" y="29" fill="#203c32" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">MIX  ·  FILTER  ·  LISTEN  ·  MEASURE</text>
+  </g>
+
+  <rect x="720" y="38" width="822" height="384" rx="28" fill="url(#panel)"/>
+  <text x="770" y="82" fill="#d5e2d8" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3">SIGNAL IN  →  ENHANCED OUTPUT</text>
+  <g opacity=".15" stroke="#d5e2d8" stroke-width="1">
+    <path d="M770 132h722M770 188h722M770 244h722M770 300h722M770 356h722"/>
+    <path d="M830 112v250M930 112v250M1030 112v250M1130 112v250M1230 112v250M1330 112v250M1430 112v250"/>
+  </g>
+
+  <path d="M770 225 C790 225 800 218 814 225 S840 235 852 221 S873 209 888 226 S914 237 930 222 S954 215 970 226 S1002 235 1020 222 S1045 211 1060 226 S1085 235 1102 222 S1128 212 1145 226 S1170 237 1187 222 S1215 212 1232 225 S1260 237 1277 222 S1302 211 1320 225 S1347 237 1364 222 S1392 211 1410 225 S1450 234 1492 222" fill="none" stroke="#a9c2ae" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M770 326 C795 326 804 322 820 326 S846 332 858 324 S883 319 898 327 S922 333 939 324 S966 319 981 327 S1010 333 1026 324 S1052 319 1068 327 S1093 333 1110 324 S1136 319 1152 327 S1180 333 1196 324 S1221 319 1237 327 S1264 333 1281 324 S1307 319 1324 327 S1350 333 1367 324 S1394 319 1411 327 S1450 331 1492 326" fill="none" stroke="url(#wave)" stroke-width="3.5" stroke-linecap="round"/>
+
+  <g stroke="#f2765b" stroke-linecap="round">
+    <path d="M900 224v-60" stroke-width="3"/><path d="M911 224v-92" stroke-width="4"/><path d="M923 224v-42" stroke-width="3"/>
+    <path d="M1147 325v-75" stroke-width="3"/><path d="M1158 325v-112" stroke-width="4"/><path d="M1170 325v-48" stroke-width="3"/>
+  </g>
+  <g fill="#f2765b"><circle cx="911" cy="132" r="5"/><circle cx="1158" cy="213" r="5"/></g>
+
+  <g transform="translate(1270 111)">
+    <circle cx="96" cy="76" r="55" fill="#f2765b"/>
+    <path d="M96 42l9 25 25 9-25 9-9 25-9-25-25-9 25-9z" fill="#fff4df"/>
+  </g>
+
+  <text x="770" y="390" fill="#d5e2d8" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">NLMS  ·  RNNOISE  ·  DUAL-MIC EXPERIMENTS</text>
+</svg>
